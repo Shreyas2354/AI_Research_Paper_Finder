@@ -1,0 +1,268 @@
+query,paper_id,relevant
+What is the difference between CNN and RNN?,P0858,0
+What is the difference between CNN and RNN?,P1572,0
+What is the difference between CNN and RNN?,P0876,0
+What is the difference between CNN and RNN?,P0419,0
+What is the difference between CNN and RNN?,P0240,0
+What is the difference between CNN and RNN?,P0293,0
+What is the difference between CNN and RNN?,P0745,0
+What is the difference between CNN and RNN?,P0674,0
+What is the difference between CNN and RNN?,P0015,0
+What is the difference between CNN and RNN?,P0048,0
+What is the difference between CNN and RNN?,P0177,0
+What is the difference between CNN and RNN?,P0952,0
+What is the difference between CNN and RNN?,P0901,0
+What is the difference between CNN and RNN?,P0613,0
+What is the difference between CNN and RNN?,P0202,0
+What is the difference between CNN and RNN?,P0460,0
+What is the difference between CNN and RNN?,P0356,0
+What is the difference between CNN and RNN?,P1824,0
+What is the difference between CNN and RNN?,P0020,0
+What is the difference between CNN and RNN?,P0629,1
+What is the difference between CNN and RNN?,P0862,0
+What is the difference between CNN and RNN?,P0179,0
+Explain the working of a Transformer,P1429,0
+Explain the working of a Transformer,P1216,1
+Explain the working of a Transformer,P0280,0
+Explain the working of a Transformer,P1710,0
+Explain the working of a Transformer,P0873,0
+Explain the working of a Transformer,P0800,0
+Explain the working of a Transformer,P0629,0
+Explain the working of a Transformer,P0464,0
+Explain the working of a Transformer,P0769,1
+Explain the working of a Transformer,P0238,0
+Explain the working of a Transformer,P0518,0
+Explain the working of a Transformer,P1560,0
+Explain the working of a Transformer,P1489,0
+Explain the working of a Transformer,P0587,0
+Explain the working of a Transformer,P1320,0
+Explain the working of a Transformer,P1192,0
+Explain the working of a Transformer,P0195,0
+Explain the working of a Transformer,P0309,0
+Explain the working of a Transformer,P1167,0
+Explain the working of a Transformer,P1271,0
+Explain the working of a Transformer,P1185,0
+Explain the working of a Transformer,P0867,0
+Explain the working of a Transformer,P0715,0
+deep learning for medical image diagnosis,P1580,1
+deep learning for medical image diagnosis,P1572,1
+deep learning for medical image diagnosis,P0192,0
+deep learning for medical image diagnosis,P0189,1
+deep learning for medical image diagnosis,P0858,1
+deep learning for medical image diagnosis,P0853,1
+deep learning for medical image diagnosis,P0862,1
+deep learning for medical image diagnosis,P0634,1
+deep learning for medical image diagnosis,P0220,1
+deep learning for medical image diagnosis,P0528,1
+deep learning for medical image diagnosis,P0398,1
+deep learning for medical image diagnosis,P1114,1
+deep learning for medical image diagnosis,P0044,0
+deep learning for medical image diagnosis,P1326,1
+deep learning for medical image diagnosis,P1343,1
+deep learning for medical image diagnosis,P0630,0
+deep learning for medical image diagnosis,P0712,1
+deep learning for medical image diagnosis,P0187,1
+deep learning for medical image diagnosis,P0399,1
+deep learning for medical image diagnosis,P0860,1
+defending neural networks against adversarial attacks,P0816,1
+defending neural networks against adversarial attacks,P0256,1
+defending neural networks against adversarial attacks,P0765,1
+defending neural networks against adversarial attacks,P1714,1
+defending neural networks against adversarial attacks,P0511,1
+defending neural networks against adversarial attacks,P0822,0
+defending neural networks against adversarial attacks,P1292,1
+defending neural networks against adversarial attacks,P0807,0
+defending neural networks against adversarial attacks,P0932,1
+defending neural networks against adversarial attacks,P0055,0
+defending neural networks against adversarial attacks,P0585,0
+defending neural networks against adversarial attacks,P1268,0
+defending neural networks against adversarial attacks,P0249,0
+defending neural networks against adversarial attacks,P1254,0
+defending neural networks against adversarial attacks,P0637,1
+semantic search using dense embeddings,P0327,1
+semantic search using dense embeddings,P0799,1
+semantic search using dense embeddings,P1754,1
+semantic search using dense embeddings,P0109,0
+semantic search using dense embeddings,P1257,1
+semantic search using dense embeddings,P0342,0
+semantic search using dense embeddings,P0961,0
+semantic search using dense embeddings,P1027,1
+semantic search using dense embeddings,P1781,0
+semantic search using dense embeddings,P1513,0
+semantic search using dense embeddings,P1288,1
+semantic search using dense embeddings,P1496,1
+semantic search using dense embeddings,P0332,0
+semantic search using dense embeddings,P1265,1
+semantic search using dense embeddings,P1757,0
+semantic search using dense embeddings,P0250,0
+semantic search using dense embeddings,P1261,0
+semantic search using dense embeddings,P0956,0
+semantic search using dense embeddings,P1674,0
+reducing hallucination in large language models,P0966,1
+reducing hallucination in large language models,P1446,1
+reducing hallucination in large language models,P0725,0
+reducing hallucination in large language models,P1494,0
+reducing hallucination in large language models,P1459,0
+reducing hallucination in large language models,P0488,0
+reducing hallucination in large language models,P1146,0
+reducing hallucination in large language models,P0988,0
+reducing hallucination in large language models,P1199,0
+reducing hallucination in large language models,P1429,0
+reducing hallucination in large language models,P1753,0
+reducing hallucination in large language models,P1504,0
+reducing hallucination in large language models,P1426,0
+reducing hallucination in large language models,P0973,1
+reducing hallucination in large language models,P0978,1
+reducing hallucination in large language models,P1750,0
+reducing hallucination in large language models,P1506,1
+reducing hallucination in large language models,P1038,0
+reducing hallucination in large language models,P1201,0
+reducing hallucination in large language models,P0976,0
+reducing hallucination in large language models,P1207,0
+robot grasping in cluttered scenes,P1090,1
+robot grasping in cluttered scenes,P0004,1
+robot grasping in cluttered scenes,P0607,0
+robot grasping in cluttered scenes,P0376,1
+robot grasping in cluttered scenes,P1561,1
+robot grasping in cluttered scenes,P0149,0
+robot grasping in cluttered scenes,P1074,0
+robot grasping in cluttered scenes,P0161,0
+robot grasping in cluttered scenes,P1563,0
+robot grasping in cluttered scenes,P1315,0
+robot grasping in cluttered scenes,P0849,0
+robot grasping in cluttered scenes,P0166,0
+robot grasping in cluttered scenes,P1302,0
+robot grasping in cluttered scenes,P1800,0
+robot grasping in cluttered scenes,P1172,0
+robot grasping in cluttered scenes,P0834,0
+robot grasping in cluttered scenes,P1549,0
+robot grasping in cluttered scenes,P1073,0
+robot grasping in cluttered scenes,P1306,0
+federated learning with privacy,P0786,1
+federated learning with privacy,P0585,1
+federated learning with privacy,P0368,0
+federated learning with privacy,P0142,0
+federated learning with privacy,P0303,1
+federated learning with privacy,P1635,1
+federated learning with privacy,P0979,1
+federated learning with privacy,P0746,1
+federated learning with privacy,P0133,1
+federated learning with privacy,P1151,0
+federated learning with privacy,P0224,1
+federated learning with privacy,P0136,0
+federated learning with privacy,P1520,1
+federated learning with privacy,P1293,1
+federated learning with privacy,P0993,1
+federated learning with privacy,P0824,0
+sentiment analysis of product reviews,P0792,1
+sentiment analysis of product reviews,P0778,0
+sentiment analysis of product reviews,P0507,0
+sentiment analysis of product reviews,P0512,0
+sentiment analysis of product reviews,P0779,0
+sentiment analysis of product reviews,P0568,0
+sentiment analysis of product reviews,P0103,0
+sentiment analysis of product reviews,P0489,0
+sentiment analysis of product reviews,P0114,0
+sentiment analysis of product reviews,P0330,0
+sentiment analysis of product reviews,P0494,1
+sentiment analysis of product reviews,P0571,0
+sentiment analysis of product reviews,P1643,0
+sentiment analysis of product reviews,P1016,0
+sentiment analysis of product reviews,P0033,0
+sentiment analysis of product reviews,P0975,0
+sentiment analysis of product reviews,P1297,0
+sentiment analysis of product reviews,P0105,1
+protein structure prediction,P0757,1
+protein structure prediction,P1869,0
+protein structure prediction,P1615,1
+protein structure prediction,P1372,1
+protein structure prediction,P1359,1
+protein structure prediction,P0901,1
+protein structure prediction,P0891,1
+protein structure prediction,P0880,0
+protein structure prediction,P0897,0
+protein structure prediction,P1125,0
+protein structure prediction,P0654,0
+protein structure prediction,P0430,0
+protein structure prediction,P1722,0
+protein structure prediction,P1855,0
+time series forecasting,P1385,1
+time series forecasting,P0981,1
+time series forecasting,P1696,1
+time series forecasting,P1467,1
+time series forecasting,P1884,1
+time series forecasting,P1132,1
+time series forecasting,P0923,0
+time series forecasting,P0689,0
+time series forecasting,P1632,1
+time series forecasting,P1387,1
+time series forecasting,P0990,1
+time series forecasting,P0925,0
+time series forecasting,P1883,0
+self-supervised representation learning,P0936,1
+self-supervised representation learning,P0937,1
+self-supervised representation learning,P0949,1
+self-supervised representation learning,P0515,0
+self-supervised representation learning,P0531,1
+self-supervised representation learning,P0229,0
+self-supervised representation learning,P0692,1
+self-supervised representation learning,P1270,1
+self-supervised representation learning,P0943,1
+self-supervised representation learning,P0298,0
+self-supervised representation learning,P0769,0
+self-supervised representation learning,P1331,1
+self-supervised representation learning,P0705,1
+real-time object detection,P0243,1
+real-time object detection,P0697,0
+real-time object detection,P0429,0
+real-time object detection,P0877,0
+real-time object detection,P0468,1
+real-time object detection,P0258,0
+real-time object detection,P1324,1
+real-time object detection,P0211,0
+real-time object detection,P0253,0
+real-time object detection,P0004,0
+real-time object detection,P0829,0
+real-time object detection,P0702,0
+real-time object detection,P0830,0
+real-time object detection,P0170,0
+real-time object detection,P1054,0
+real-time object detection,P1183,0
+real-time object detection,P0014,1
+real-time object detection,P1661,0
+real-time object detection,P0463,0
+real-time object detection,P1063,0
+real-time object detection,P0254,0
+fake news detection on social media,P0341,1
+fake news detection on social media,P0512,0
+fake news detection on social media,P1519,1
+fake news detection on social media,P0743,0
+fake news detection on social media,P1677,0
+fake news detection on social media,P0503,0
+fake news detection on social media,P0734,0
+fake news detection on social media,P0330,0
+fake news detection on social media,P1280,0
+fake news detection on social media,P1543,0
+fake news detection on social media,P0732,0
+fake news detection on social media,P1741,0
+fake news detection on social media,P1783,1
+fake news detection on social media,P0037,0
+fake news detection on social media,P1430,0
+fake news detection on social media,P1016,0
+fake news detection on social media,P0490,0
+fake news detection on social media,P0361,0
+uncertainty estimation in neural networks,P0233,1
+uncertainty estimation in neural networks,P1145,1
+uncertainty estimation in neural networks,P1383,1
+uncertainty estimation in neural networks,P1000,1
+uncertainty estimation in neural networks,P0918,1
+uncertainty estimation in neural networks,P1142,1
+uncertainty estimation in neural networks,P0053,0
+uncertainty estimation in neural networks,P0395,1
+uncertainty estimation in neural networks,P0052,1
+uncertainty estimation in neural networks,P0066,1
+uncertainty estimation in neural networks,P0402,1
+uncertainty estimation in neural networks,P1343,1
+uncertainty estimation in neural networks,P0657,1
+uncertainty estimation in neural networks,P1695,0
+uncertainty estimation in neural networks,P1377,1

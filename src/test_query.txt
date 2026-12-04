@@ -1,0 +1,36 @@
+deep learning for medical image diagnosis
+medical image segmentation with neural networks
+drug discovery using molecular machine learning
+protein structure prediction
+explainable AI for healthcare
+real-time object detection
+image super-resolution and denoising
+video action recognition
+3D reconstruction from point clouds
+semantic segmentation of scenes
+lightweight models for edge devices
+large language models for question answering
+reducing hallucination in language models
+retrieval-augmented generation
+Transformer architecture for language understanding
+machine translation for low-resource languages
+semantic search using dense embeddings
+recommender systems with neural networks
+dense retrieval for document search
+defending neural networks against adversarial attacks
+malware and intrusion detection with machine learning
+privacy-preserving machine learning
+federated learning with privacy guarantees
+robot grasping and manipulation
+autonomous navigation and SLAM
+reinforcement learning for control
+deep reinforcement learning with sparse rewards
+self-supervised representation learning
+uncertainty estimation in neural networks
+Bayesian methods and Gaussian processes
+causal inference from observational data
+graph neural networks for node classification
+time series forecasting with deep learning
+explainable and interpretable machine learning
+survey of deep learning methods
+comprehensive review of large language models

@@ -1,0 +1,15 @@
+What is the difference between CNN and RNN?
+Explain the working of a Transformer
+deep learning for medical image diagnosis
+defending neural networks against adversarial attacks
+semantic search using dense embeddings
+reducing hallucination in large language models
+robot grasping in cluttered scenes
+federated learning with privacy
+sentiment analysis of product reviews
+protein structure prediction
+time series forecasting
+self-supervised representation learning
+real-time object detection
+fake news detection on social media
+uncertainty estimation in neural networks

@@ -1,0 +1,7 @@
+Method,Precision@5,Recall@5,MRR,Avg time (ms),Queries
+FAISS,0.613,0.472,0.9,30.7,15
+ChromaDB,0.613,0.472,0.9,59.0,15
+BM25 (keywords),0.52,0.393,0.822,8.2,15
+FAISS + ChromaDB (RRF),0.613,0.472,0.9,54.3,15
+Hybrid: FAISS + ChromaDB + BM25,0.587,0.444,0.867,73.9,15
+Hybrid + Rerank,0.613,0.444,0.876,3164.3,15
