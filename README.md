@@ -4,6 +4,8 @@
 
 ### Find research papers by *meaning*, not just keywords.
 
+**🚀 [Live Demo](https://ai-research-paper-finder-shreyas.streamlit.app/)**
+
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![FAISS](https://img.shields.io/badge/Vector%20index-FAISS-0467DF)
